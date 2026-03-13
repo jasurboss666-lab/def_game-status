@@ -1,0 +1,28 @@
+def analyze_score(name, score):
+    if score<0:
+        return "score can't be negative"
+
+    if 0<=score<=50:
+        status="beginner"
+
+    elif 51<=score<=150:
+        status="elementary"
+
+    elif 150<=score<=300:
+        status="advanced"
+
+    else:
+        status="Expert"
+
+    final_score=score
+    if status=="Expert":
+        final_score=score+20
+
+
+    return f"{name}, your final score is {final_score} and your status is {status}"
+
+print(analyze_score("mike", 200))
+print(analyze_score("jack", 310))
+print(analyze_score("bob", 60))
+print(analyze_score("tom", 40))
+print(analyze_score("john", -200)) 
